@@ -2,9 +2,9 @@
 spring:
   datasource:
     driver-class-name: org.postgresql.Driver
-    username: postgres
-    password: root
-    url: jdbc:postgresql://localhost/postgres
+    username: neondb_owner
+    password: npg_HlK8WOTZ4xIc
+    url: jdbc:postgresql://ep-late-rice-biz15z9q-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
     platform: postgres
     initialization-mode: always
     continue-on-error: true
